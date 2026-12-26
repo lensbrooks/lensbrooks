@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I’m lensbrooks 👋
 
-<!--
-**lensbrooks/lensbrooks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI developer interested in building practical, human-centered AI systems.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI agents & LLMs** — tool use, automation, and agent workflows
+- **Multimodal AI** — real-time voice, vision, and interaction
+- **Edge AI** — local inference, model optimization, and deployment
+- **Human-computer interaction** — intuitive ways to work with intelligent systems
+
+## What I’m exploring
+
+I enjoy learning from open-source research, prototyping ideas, and understanding how AI systems work beyond the demo.
+
+Always curious, always learning.
